@@ -1,5 +1,4 @@
 <!-- index.html -->
-<!DOCTYPE html>
 <html>
   <body>
     <h1>Hello, world! KL is so hot 🎉</h1>
